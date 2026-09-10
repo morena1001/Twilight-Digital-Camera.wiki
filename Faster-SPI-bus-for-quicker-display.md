@@ -1,0 +1,1 @@
+Setting speed to 80 MHz will definitely increase the overall speed of transmission, but it might be too fast for the camera.
