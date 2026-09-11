@@ -11,3 +11,4 @@
 
 ### Multithreading
 * [Separate camera from display with threads](https://github.com/morena1001/Twilight-Digital-Camera/wiki/Separate-camera-from-display-with-threads)
+* [Mutex when using frame buffer](https://github.com/morena1001/Twilight-Digital-Camera/wiki/Mutex-when-using-frame-buffer)
