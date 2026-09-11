@@ -8,3 +8,6 @@
 
 ### Converting JPG to RGB565 bitmap for manual adjustment of values
 * [JPG to RGB565 bitmap to more directly add effects](https://github.com/morena1001/Twilight-Digital-Camera/wiki/JPG-to-RGB565-bitmap-to-more-directly-add-effects)
+
+### Multithreading
+* [text](url)
